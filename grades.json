@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:08:52.878323Z",
+  "updated": "2026-12-13T22:29:06.251039Z",
   "stocks": [
     {
       "ticker": "A",
@@ -451,7 +451,7 @@
       "price": 2.63,
       "change": -0.03,
       "changePct": -1.12782,
-      "marketCap": 40545452860,
+      "marketCap": 41655093513,
       "scores": {
         "good": 4,
         "ok": 3,
@@ -581,7 +581,7 @@
       "price": 189.61,
       "change": 5.54,
       "changePct": 3.00972,
-      "marketCap": 113148289490,
+      "marketCap": 113148288921,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -633,7 +633,7 @@
       "price": 72,
       "change": 0.08,
       "changePct": 0.11123,
-      "marketCap": 6303988800,
+      "marketCap": 6265813320,
       "scores": {
         "good": 3,
         "ok": 0,
@@ -1517,7 +1517,7 @@
       "price": 7.84,
       "change": -0.4,
       "changePct": -4.85437,
-      "marketCap": 12520706451,
+      "marketCap": 12680910751,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -2609,7 +2609,7 @@
       "price": 27.44,
       "change": -0.4352,
       "changePct": -1.56124,
-      "marketCap": 2164491347,
+      "marketCap": 2164491237,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -3545,7 +3545,7 @@
       "price": 33.16,
       "change": 0.26,
       "changePct": 0.79027,
-      "marketCap": 11854566365,
+      "marketCap": 11854567095,
       "scores": {
         "good": 2,
         "ok": 5,
@@ -3701,7 +3701,7 @@
       "price": 18.48,
       "change": -0.07,
       "changePct": -0.37736,
-      "marketCap": 2356162227,
+      "marketCap": 2356162153,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -4455,7 +4455,7 @@
       "price": 55.09,
       "change": 0.13,
       "changePct": 0.23654,
-      "marketCap": 3932511065,
+      "marketCap": 3932510955,
       "scores": {
         "good": 3,
         "ok": 0,
@@ -4871,7 +4871,7 @@
       "price": 1143.43,
       "change": -2.04,
       "changePct": -0.17809,
-      "marketCap": 71905819020,
+      "marketCap": 71905820164,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -5157,7 +5157,7 @@
       "price": 20.04,
       "change": 0.02,
       "changePct": 0.0999001,
-      "marketCap": 4357214154,
+      "marketCap": 4357214715,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -5417,7 +5417,7 @@
       "price": 256.55,
       "change": 2.67,
       "changePct": 1.05168,
-      "marketCap": 7868662495,
+      "marketCap": 7571115292,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -5443,7 +5443,7 @@
       "price": 31.2,
       "change": -0.02,
       "changePct": -0.0640615,
-      "marketCap": 68876299596,
+      "marketCap": 68876304370,
       "scores": {
         "good": 3,
         "ok": 4,
@@ -5573,7 +5573,7 @@
       "price": 37.98,
       "change": 1.06,
       "changePct": 2.87107,
-      "marketCap": 2736517109,
+      "marketCap": 2736516920,
       "scores": {
         "good": 1,
         "ok": 6,
@@ -5677,7 +5677,7 @@
       "price": 21.8,
       "change": 0,
       "changePct": 0,
-      "marketCap": 66980271362,
+      "marketCap": 65461691537,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -7003,7 +7003,7 @@
       "price": 87.22,
       "change": 1.93,
       "changePct": 2.26287,
-      "marketCap": 217135941465,
+      "marketCap": 216790081108,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -7237,7 +7237,7 @@
       "price": 61.92,
       "change": 1.1,
       "changePct": 1.80862,
-      "marketCap": 3993778947,
+      "marketCap": 3993778885,
       "scores": {
         "good": 0,
         "ok": 4,
@@ -7341,7 +7341,7 @@
       "price": 2.38,
       "change": 0.02,
       "changePct": 0.84746,
-      "marketCap": 26573596427,
+      "marketCap": 25441570126,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -7367,7 +7367,7 @@
       "price": 2.18,
       "change": -0.01,
       "changePct": -0.45662,
-      "marketCap": 24340524138,
+      "marketCap": 24340523007,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -7497,7 +7497,7 @@
       "price": 22.71,
       "change": -0.4,
       "changePct": -1.73085,
-      "marketCap": 130700227959,
+      "marketCap": 128771123125,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -7757,7 +7757,7 @@
       "price": 36.83,
       "change": 0.48,
       "changePct": 1.3205,
-      "marketCap": 18602295503,
+      "marketCap": 18602297308,
       "scores": {
         "good": 1,
         "ok": 3,
@@ -7835,7 +7835,7 @@
       "price": 20.62,
       "change": -0.18,
       "changePct": -0.86538,
-      "marketCap": 71474841445,
+      "marketCap": 69966456876,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -8043,7 +8043,7 @@
       "price": 19.16,
       "change": 0.36,
       "changePct": 1.91489,
-      "marketCap": 21748368564,
+      "marketCap": 21479784527,
       "scores": {
         "good": 4,
         "ok": 0,
@@ -8303,7 +8303,7 @@
       "price": 29.71,
       "change": 0.01,
       "changePct": 0.03367003,
-      "marketCap": 13356168707,
+      "marketCap": 13356083766,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -8433,7 +8433,7 @@
       "price": 11.13,
       "change": -0.27,
       "changePct": -2.36842,
-      "marketCap": 5237485504,
+      "marketCap": 5237485559,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -8615,7 +8615,7 @@
       "price": 65.84,
       "change": 4.27,
       "changePct": 6.9352,
-      "marketCap": 22382619292,
+      "marketCap": 22373447648,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -8667,7 +8667,7 @@
       "price": 12.77,
       "change": 0.42,
       "changePct": 3.40081,
-      "marketCap": 5138745052,
+      "marketCap": 5044531197,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -8719,7 +8719,7 @@
       "price": 348.98,
       "change": -2.02,
       "changePct": -0.5755,
-      "marketCap": 9385099597,
+      "marketCap": 9385099946,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -9291,7 +9291,7 @@
       "price": 87.55,
       "change": -2.52,
       "changePct": -2.79782,
-      "marketCap": 4182687942,
+      "marketCap": 4182687855,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -9343,7 +9343,7 @@
       "price": 128.49,
       "change": -0.13,
       "changePct": -0.10107,
-      "marketCap": 5218513161,
+      "marketCap": 5218513290,
       "scores": {
         "good": 2,
         "ok": 0,
@@ -9369,7 +9369,7 @@
       "price": 54.67,
       "change": 0.71,
       "changePct": 1.31579,
-      "marketCap": 3495546770,
+      "marketCap": 3438930901,
       "scores": {
         "good": 5,
         "ok": 0,
@@ -9551,7 +9551,7 @@
       "price": 41.62,
       "change": 0.88,
       "changePct": 2.16004,
-      "marketCap": 92643386190,
+      "marketCap": 92643385316,
       "scores": {
         "good": 1,
         "ok": 3,
@@ -9577,7 +9577,7 @@
       "price": 13.5,
       "change": 0.25,
       "changePct": 1.88679,
-      "marketCap": 92643386189,
+      "marketCap": 92643385311,
       "scores": {
         "good": 1,
         "ok": 3,
@@ -9603,7 +9603,7 @@
       "price": 13.2,
       "change": 0.14,
       "changePct": 1.07198,
-      "marketCap": 92643386180,
+      "marketCap": 92643385309,
       "scores": {
         "good": 1,
         "ok": 3,
@@ -9733,7 +9733,7 @@
       "price": 88.19,
       "change": -1.1,
       "changePct": -1.23194,
-      "marketCap": 21864786194,
+      "marketCap": 21864785841,
       "scores": {
         "good": 2,
         "ok": 1,
@@ -9915,7 +9915,7 @@
       "price": 41.78,
       "change": -2.45,
       "changePct": -5.53923,
-      "marketCap": 109516015559,
+      "marketCap": 107613272428,
       "scores": {
         "good": 4,
         "ok": 4,
@@ -9993,7 +9993,7 @@
       "price": 12.685,
       "change": -0.115,
       "changePct": -0.89844,
-      "marketCap": 93056183610,
+      "marketCap": 92643386184,
       "scores": {
         "good": 1,
         "ok": 4,
@@ -10643,7 +10643,7 @@
       "price": 57.57,
       "change": -0.77,
       "changePct": -1.31985,
-      "marketCap": 125698757513,
+      "marketCap": 125765415743,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -10721,7 +10721,7 @@
       "price": 76.37,
       "change": -0.53,
       "changePct": -0.68921,
-      "marketCap": 151166857425,
+      "marketCap": 152859245340,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -10825,7 +10825,7 @@
       "price": 21.03,
       "change": -0.36,
       "changePct": -1.68303,
-      "marketCap": 5341343477,
+      "marketCap": 5341343729,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -11085,7 +11085,7 @@
       "price": 15.81,
       "change": 1.06,
       "changePct": 7.18644,
-      "marketCap": 6928412980,
+      "marketCap": 7060591315,
       "scores": {
         "good": 0,
         "ok": 1,
@@ -11189,7 +11189,7 @@
       "price": 26.74,
       "change": 0.02,
       "changePct": 0.0748503,
-      "marketCap": 179150552830,
+      "marketCap": 178248974636,
       "scores": {
         "good": 1,
         "ok": 4,
@@ -11605,7 +11605,7 @@
       "price": 33.475,
       "change": 1.215,
       "changePct": 3.76627,
-      "marketCap": 2981734643,
+      "marketCap": 2981734609,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -12645,7 +12645,7 @@
       "price": 35.06,
       "change": 0.55,
       "changePct": 1.59374,
-      "marketCap": 2008602160,
+      "marketCap": 2011204138,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -12671,7 +12671,7 @@
       "price": 31.44,
       "change": 0.52,
       "changePct": 1.68176,
-      "marketCap": 2011553334,
+      "marketCap": 2008602155,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -13399,7 +13399,7 @@
       "price": 51.52,
       "change": 0.03,
       "changePct": 0.05826374,
-      "marketCap": 39966366583,
+      "marketCap": 39966364626,
       "scores": {
         "good": 3,
         "ok": 5,
@@ -13503,7 +13503,7 @@
       "price": 33.84,
       "change": 0.41,
       "changePct": 1.22644,
-      "marketCap": 12772597078,
+      "marketCap": 12772596604,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -13555,7 +13555,7 @@
       "price": 79.2,
       "change": 0.74,
       "changePct": 0.94316,
-      "marketCap": 18704306650,
+      "marketCap": 18704306174,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -13867,7 +13867,7 @@
       "price": 28.34,
       "change": 0.28,
       "changePct": 0.99786,
-      "marketCap": 2225966745,
+      "marketCap": 2225966717,
       "scores": {
         "good": 2,
         "ok": 0,
@@ -13971,7 +13971,7 @@
       "price": 3.92,
       "change": 0.09000006,
       "changePct": 2.34987,
-      "marketCap": 2098849371,
+      "marketCap": 2098849407,
       "scores": {
         "good": 6,
         "ok": 0,
@@ -14205,7 +14205,7 @@
       "price": 314.63,
       "change": -4.5,
       "changePct": -1.41008,
-      "marketCap": 112616735721,
+      "marketCap": 112616738238,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -15167,7 +15167,7 @@
       "price": 60.74,
       "change": 0.22,
       "changePct": 0.36352,
-      "marketCap": 11550032558,
+      "marketCap": 11550033226,
       "scores": {
         "good": 4,
         "ok": 3,
@@ -15453,7 +15453,7 @@
       "price": 90.12,
       "change": 0.52,
       "changePct": 0.58036,
-      "marketCap": 78364271006,
+      "marketCap": 78364269474,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -15635,7 +15635,7 @@
       "price": 17.34,
       "change": 0.19,
       "changePct": 1.10787,
-      "marketCap": 31078440696,
+      "marketCap": 31078440956,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -15817,7 +15817,7 @@
       "price": 44.08,
       "change": -1.8,
       "changePct": -3.92328,
-      "marketCap": 11308860780,
+      "marketCap": 11308861353,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -17533,7 +17533,7 @@
       "price": 17.17,
       "change": 0.37,
       "changePct": 2.20238,
-      "marketCap": 2071296563,
+      "marketCap": 2026661705,
       "scores": {
         "good": 1,
         "ok": 1,
@@ -17689,7 +17689,7 @@
       "price": 31.64,
       "change": -0.47,
       "changePct": -1.46372,
-      "marketCap": 57663814445,
+      "marketCap": 57663814730,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -17741,7 +17741,7 @@
       "price": 36.56,
       "change": -0.49,
       "changePct": -1.32254,
-      "marketCap": 7871014099,
+      "marketCap": 7871014026,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -17923,7 +17923,7 @@
       "price": 165.35,
       "change": -9.06,
       "changePct": -5.19466,
-      "marketCap": 59698388453,
+      "marketCap": 59698388950,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -18027,7 +18027,7 @@
       "price": 300.8,
       "change": -29.19,
       "changePct": -8.84572,
-      "marketCap": 188287425530,
+      "marketCap": 188287414701,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -18547,7 +18547,7 @@
       "price": 133.66,
       "change": 4.84,
       "changePct": 3.75718,
-      "marketCap": 11130274526,
+      "marketCap": 11130275328,
       "scores": {
         "good": 4,
         "ok": 4,
@@ -18573,7 +18573,7 @@
       "price": 54.97,
       "change": -0.56,
       "changePct": -1.00846,
-      "marketCap": 5148973441,
+      "marketCap": 5148973551,
       "scores": {
         "good": 6,
         "ok": 1,
@@ -18599,7 +18599,7 @@
       "price": 12.46,
       "change": 0.45,
       "changePct": 3.74688,
-      "marketCap": 3569415727,
+      "marketCap": 3569415677,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -18859,7 +18859,7 @@
       "price": 30.37,
       "change": 1.14,
       "changePct": 3.9001,
-      "marketCap": 5413082290,
+      "marketCap": 5413082199,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -19847,7 +19847,7 @@
       "price": 50.55,
       "change": -2.44,
       "changePct": -4.60464,
-      "marketCap": 74912787540,
+      "marketCap": 77271636766,
       "scores": {
         "good": 2,
         "ok": 6,
@@ -20211,7 +20211,7 @@
       "price": 116.56,
       "change": -2.21,
       "changePct": -1.86074,
-      "marketCap": 43259350599,
+      "marketCap": 43259349667,
       "scores": {
         "good": 3,
         "ok": 4,
@@ -20263,7 +20263,7 @@
       "price": 47.11,
       "change": 0.03,
       "changePct": 0.06372133,
-      "marketCap": 7303443844,
+      "marketCap": 7319830021,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -20835,7 +20835,7 @@
       "price": 19.62,
       "change": 0.42,
       "changePct": 2.1875,
-      "marketCap": 3702913011,
+      "marketCap": 3491541748,
       "scores": {
         "good": 3,
         "ok": 4,
@@ -21381,7 +21381,7 @@
       "price": 36.69,
       "change": -2.72,
       "changePct": -6.9018,
-      "marketCap": 88589624533,
+      "marketCap": 93519328229,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -21563,7 +21563,7 @@
       "price": 10.03,
       "change": 0.03,
       "changePct": 0.3,
-      "marketCap": 32475745489,
+      "marketCap": 33722041975,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -23305,7 +23305,7 @@
       "price": 1932.14,
       "change": -29.31995,
       "changePct": -1.4948,
-      "marketCap": 21373125941,
+      "marketCap": 21373127873,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -23929,7 +23929,7 @@
       "price": 22,
       "change": 0.78,
       "changePct": 3.67578,
-      "marketCap": 3646975816,
+      "marketCap": 3646975772,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -24007,7 +24007,7 @@
       "price": 48.66,
       "change": -0.12,
       "changePct": -0.246,
-      "marketCap": 25889443418,
+      "marketCap": 25889441861,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -24397,7 +24397,7 @@
       "price": 19.99,
       "change": -0.22,
       "changePct": -1.08857,
-      "marketCap": 10690786793,
+      "marketCap": 10618951468,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -24917,7 +24917,7 @@
       "price": 11.68,
       "change": -0.35,
       "changePct": -2.90939,
-      "marketCap": 3063990141,
+      "marketCap": 3063990012,
       "scores": {
         "good": 6,
         "ok": 1,
@@ -25463,7 +25463,7 @@
       "price": 89.38,
       "change": 1.25,
       "changePct": 1.41836,
-      "marketCap": 12530583337,
+      "marketCap": 12530583516,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -25515,7 +25515,7 @@
       "price": 112.41,
       "change": 0.71,
       "changePct": 0.63563,
-      "marketCap": 28109040576,
+      "marketCap": 28114079017,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -25671,7 +25671,7 @@
       "price": 11.97,
       "change": 0.12,
       "changePct": 1.01266,
-      "marketCap": 3093196296,
+      "marketCap": 3093196332,
       "scores": {
         "good": 4,
         "ok": 0,
@@ -25723,7 +25723,7 @@
       "price": 71.2,
       "change": 2.44,
       "changePct": 3.54857,
-      "marketCap": 2536430438,
+      "marketCap": 2536430295,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -25957,7 +25957,7 @@
       "price": 3.865,
       "change": 0.415,
       "changePct": 12.02899,
-      "marketCap": 19410037127,
+      "marketCap": 18581406825,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -26191,7 +26191,7 @@
       "price": 28.09,
       "change": 0.34,
       "changePct": 1.22523,
-      "marketCap": 4759947073,
+      "marketCap": 4759947242,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -26737,7 +26737,7 @@
       "price": 78.14,
       "change": 4.57,
       "changePct": 6.21177,
-      "marketCap": 10351338169,
+      "marketCap": 10351337935,
       "scores": {
         "good": 7,
         "ok": 1,
@@ -26919,7 +26919,7 @@
       "price": 264.8,
       "change": -3.54,
       "changePct": -1.31922,
-      "marketCap": 3265379750750,
+      "marketCap": 3266266847696.9995,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -26945,7 +26945,7 @@
       "price": 268.85,
       "change": -3.13,
       "changePct": -1.15082,
-      "marketCap": 3265379750852,
+      "marketCap": 3266266847774,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -27309,7 +27309,7 @@
       "price": 6.58,
       "change": -0.05,
       "changePct": -0.75415,
-      "marketCap": 4478682718,
+      "marketCap": 4478682619,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -27621,7 +27621,7 @@
       "price": 50.28,
       "change": -0.21,
       "changePct": -0.41592,
-      "marketCap": 101338153291,
+      "marketCap": 101751423215,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -27907,7 +27907,7 @@
       "price": 9.1,
       "change": -0.7,
       "changePct": -7.14286,
-      "marketCap": 4807024604,
+      "marketCap": 4807024377,
       "scores": {
         "good": 7,
         "ok": 1,
@@ -28323,7 +28323,7 @@
       "price": 14.59,
       "change": -0.2,
       "changePct": -1.35227,
-      "marketCap": 2586829819,
+      "marketCap": 2629347486,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -28635,7 +28635,7 @@
       "price": 35.28,
       "change": -0.83,
       "changePct": -2.29853,
-      "marketCap": 3473838250,
+      "marketCap": 3473838320,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -28973,7 +28973,7 @@
       "price": 9.44,
       "change": 0.08,
       "changePct": 0.8547,
-      "marketCap": 41597787538,
+      "marketCap": 41264538640,
       "scores": {
         "good": 3,
         "ok": 4,
@@ -29051,7 +29051,7 @@
       "price": 33.64,
       "change": 0.28,
       "changePct": 0.83933,
-      "marketCap": 44902590221,
+      "marketCap": 43918522093,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -29077,7 +29077,7 @@
       "price": 14.38,
       "change": 0.23,
       "changePct": 1.62544,
-      "marketCap": 9016742507,
+      "marketCap": 9112435683,
       "scores": {
         "good": 7,
         "ok": 0,
@@ -29103,7 +29103,7 @@
       "price": 115.06,
       "change": -3.46,
       "changePct": -2.91934,
-      "marketCap": 9351076238,
+      "marketCap": 9351076123,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -29363,7 +29363,7 @@
       "price": 31.61,
       "change": -3.27,
       "changePct": -9.375,
-      "marketCap": 3159965626,
+      "marketCap": 3159965689,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -29571,7 +29571,7 @@
       "price": 78.45,
       "change": -1.14,
       "changePct": -1.43234,
-      "marketCap": 275776688314,
+      "marketCap": 274990904401,
       "scores": {
         "good": 1,
         "ok": 4,
@@ -30741,7 +30741,7 @@
       "price": 180.14,
       "change": 0.2,
       "changePct": 0.11115,
-      "marketCap": 26427515620,
+      "marketCap": 26117948813,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -31105,7 +31105,7 @@
       "price": 12.88,
       "change": -0.14,
       "changePct": -1.07527,
-      "marketCap": 54289370879,
+      "marketCap": 53581835307,
       "scores": {
         "good": 7,
         "ok": 0,
@@ -31131,7 +31131,7 @@
       "price": 28.63,
       "change": -0.61,
       "changePct": -2.08618,
-      "marketCap": 82798496326,
+      "marketCap": 82739807345,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -32067,7 +32067,7 @@
       "price": 6.73,
       "change": 0.07,
       "changePct": 1.05105,
-      "marketCap": 74178235195,
+      "marketCap": 74178232315,
       "scores": {
         "good": 2,
         "ok": 1,
@@ -32717,7 +32717,7 @@
       "price": 83.95,
       "change": 2.07,
       "changePct": 2.52809,
-      "marketCap": 3996094380,
+      "marketCap": 3996094464,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -32925,7 +32925,7 @@
       "price": 107.92,
       "change": -4.57,
       "changePct": -4.06258,
-      "marketCap": 37607827024,
+      "marketCap": 38712999267,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -33003,7 +33003,7 @@
       "price": 7.13,
       "change": 0.22,
       "changePct": 3.18379,
-      "marketCap": 2192168275,
+      "marketCap": 2188084717,
       "scores": {
         "good": 2,
         "ok": 1,
@@ -33081,7 +33081,7 @@
       "price": 32.94,
       "change": -0.15,
       "changePct": -0.45331,
-      "marketCap": 44829639505,
+      "marketCap": 44829639308,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -33627,7 +33627,7 @@
       "price": 103.05,
       "change": 1.88,
       "changePct": 1.85826,
-      "marketCap": 8096813788,
+      "marketCap": 8096813891,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -33991,7 +33991,7 @@
       "price": 17.43,
       "change": 0.33,
       "changePct": 1.92982,
-      "marketCap": 8551309850,
+      "marketCap": 8270573224,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -34121,7 +34121,7 @@
       "price": 19.87,
       "change": -1.23,
       "changePct": -5.82938,
-      "marketCap": 5594731064,
+      "marketCap": 5594731183,
       "scores": {
         "good": 6,
         "ok": 0,
@@ -34277,7 +34277,7 @@
       "price": 153.47,
       "change": -2.18,
       "changePct": -1.40058,
-      "marketCap": 15589534626,
+      "marketCap": 15589534166,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -34563,7 +34563,7 @@
       "price": 11.58,
       "change": 0.475,
       "changePct": 4.27735,
-      "marketCap": 3861388878,
+      "marketCap": 3856297152,
       "scores": {
         "good": 1,
         "ok": 2,
@@ -34615,7 +34615,7 @@
       "price": 11.48,
       "change": 0.47,
       "changePct": 4.26885,
-      "marketCap": 3861388887,
+      "marketCap": 3856297163,
       "scores": {
         "good": 1,
         "ok": 2,
@@ -34901,7 +34901,7 @@
       "price": 73.41,
       "change": -0.15,
       "changePct": -0.20392,
-      "marketCap": 18059006600,
+      "marketCap": 18059007921,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -35161,7 +35161,7 @@
       "price": 11.49,
       "change": 0.84,
       "changePct": 7.88732,
-      "marketCap": 11743087576,
+      "marketCap": 11228883959,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -35551,7 +35551,7 @@
       "price": 113.03,
       "change": 1.73,
       "changePct": 1.55436,
-      "marketCap": 10518974526,
+      "marketCap": 10518973848,
       "scores": {
         "good": 1,
         "ok": 0,
@@ -35577,7 +35577,7 @@
       "price": 114.33,
       "change": 0.91,
       "changePct": 0.80233,
-      "marketCap": 10518973952,
+      "marketCap": 10518974409,
       "scores": {
         "good": 1,
         "ok": 0,
@@ -36331,7 +36331,7 @@
       "price": 53.57,
       "change": 4.78,
       "changePct": 9.79709,
-      "marketCap": 15808599033,
+      "marketCap": 15279971505,
       "scores": {
         "good": 6,
         "ok": 0,
@@ -36643,7 +36643,7 @@
       "price": 4.68,
       "change": -0.04,
       "changePct": -0.84746,
-      "marketCap": 69819391924,
+      "marketCap": 68388322331,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -36799,7 +36799,7 @@
       "price": 23.21,
       "change": -0.25,
       "changePct": -1.06564,
-      "marketCap": 6848282115,
+      "marketCap": 6848282092,
       "scores": {
         "good": 1,
         "ok": 4,
@@ -37371,7 +37371,7 @@
       "price": 46.59,
       "change": -0.49,
       "changePct": -1.04078,
-      "marketCap": 3440746556,
+      "marketCap": 3440746463,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -38047,7 +38047,7 @@
       "price": 9.12,
       "change": -0.18,
       "changePct": -1.93548,
-      "marketCap": 112560183776,
+      "marketCap": 115267114642,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -38645,7 +38645,7 @@
       "price": 48.81,
       "change": 0.87,
       "changePct": 1.81477,
-      "marketCap": 13133037220,
+      "marketCap": 13133037562,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -39061,7 +39061,7 @@
       "price": 10.07,
       "change": 0.32,
       "changePct": 3.28205,
-      "marketCap": 3035900942,
+      "marketCap": 2999325564,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -39191,7 +39191,7 @@
       "price": 331.23,
       "change": 1.73,
       "changePct": 0.52504,
-      "marketCap": 10437460407,
+      "marketCap": 10437460738,
       "scores": {
         "good": 4,
         "ok": 4,
@@ -40283,7 +40283,7 @@
       "price": 59.01,
       "change": -0.05,
       "changePct": -0.08465967,
-      "marketCap": 44496000599,
+      "marketCap": 45065560634,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -40621,7 +40621,7 @@
       "price": 19.02,
       "change": -0.28,
       "changePct": -1.45078,
-      "marketCap": 218050966505,
+      "marketCap": 221624385085,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -40985,7 +40985,7 @@
       "price": 32.21,
       "change": 0.72,
       "changePct": 2.28644,
-      "marketCap": 7902104971,
+      "marketCap": 7902105068,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -41531,7 +41531,7 @@
       "price": 80.48,
       "change": -0.69,
       "changePct": -0.85007,
-      "marketCap": 81612030473,
+      "marketCap": 81999057908,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -41687,7 +41687,7 @@
       "price": 84.94,
       "change": -1.8,
       "changePct": -2.07517,
-      "marketCap": 5013685003,
+      "marketCap": 5067943486,
       "scores": {
         "good": 4,
         "ok": 3,
@@ -41791,7 +41791,7 @@
       "price": 53.72,
       "change": -1.04,
       "changePct": -1.8992,
-      "marketCap": 5465395604,
+      "marketCap": 5465419080,
       "scores": {
         "good": 3,
         "ok": 5,
@@ -41947,7 +41947,7 @@
       "price": 8.4,
       "change": -0.07,
       "changePct": -0.82645,
-      "marketCap": 24552955022,
+      "marketCap": 24921122192,
       "scores": {
         "good": 1,
         "ok": 2,
@@ -42701,7 +42701,7 @@
       "price": 12.62,
       "change": 0.39,
       "changePct": 3.18888,
-      "marketCap": 61062301503,
+      "marketCap": 61062300468,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -42883,7 +42883,7 @@
       "price": 40.67,
       "change": 0.1,
       "changePct": 0.24649,
-      "marketCap": 179112380616,
+      "marketCap": 182182736807,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -42935,7 +42935,7 @@
       "price": 151.71,
       "change": -0.38,
       "changePct": -0.24985,
-      "marketCap": 286523082108,
+      "marketCap": 286523096976,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -43117,7 +43117,7 @@
       "price": 29.32,
       "change": -0.26,
       "changePct": -0.87897,
-      "marketCap": 15713258314,
+      "marketCap": 15712056311,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -43143,7 +43143,7 @@
       "price": 26.12,
       "change": -0.24,
       "changePct": -0.91047,
-      "marketCap": 14632970979,
+      "marketCap": 14601893037,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -43299,7 +43299,7 @@
       "price": 73.87,
       "change": 0.8,
       "changePct": 1.09484,
-      "marketCap": 11812207614,
+      "marketCap": 11812207540,
       "scores": {
         "good": 4,
         "ok": 4,
@@ -43455,7 +43455,7 @@
       "price": 20.17,
       "change": -0.22,
       "changePct": -1.07896,
-      "marketCap": 5414390043,
+      "marketCap": 5414389861,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -44079,7 +44079,7 @@
       "price": 29.46,
       "change": -0.1,
       "changePct": -0.33829,
-      "marketCap": 9855097161,
+      "marketCap": 9855096896,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -44235,7 +44235,7 @@
       "price": 81.46,
       "change": 0.92,
       "changePct": 1.14229,
-      "marketCap": 5010033484,
+      "marketCap": 5010033647,
       "scores": {
         "good": 1,
         "ok": 4,
@@ -45431,7 +45431,7 @@
       "price": 34.23,
       "change": 0.08,
       "changePct": 0.23426,
-      "marketCap": 4316784938,
+      "marketCap": 4316784973,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -45951,7 +45951,7 @@
       "price": 91.52,
       "change": 4.06,
       "changePct": 4.64212,
-      "marketCap": 130269241731,
+      "marketCap": 130269241274,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -46285,24 +46285,24 @@
       "ticker": "PFLA",
       "name": "PennantPark Floating Rate Capital Ltd.",
       "sector": "Financial Services",
-      "grade": "A+",
+      "grade": "B",
       "price": 24.6,
       "change": 0.48,
       "changePct": 1.99005,
       "marketCap": 2441136277,
       "scores": {
-        "good": 6,
-        "ok": 0,
-        "bad": 0,
+        "good": 4,
+        "ok": 1,
+        "bad": 1,
         "total": 6
       },
       "ratioGrades": {
         "currentRatio": "good",
         "debtToEquity": "good",
-        "assetTurnover": "good",
+        "assetTurnover": "ok",
         "operatingMargin": "good",
         "peRatio": "good",
-        "revenueGrowth": "good",
+        "revenueGrowth": "bad",
         "fcfYield": null,
         "evToSales": null
       }
@@ -46497,7 +46497,7 @@
       "price": 28.12,
       "change": 0.26,
       "changePct": 0.93324,
-      "marketCap": 27485266502,
+      "marketCap": 27216896533,
       "scores": {
         "good": 3,
         "ok": 4,
@@ -46835,7 +46835,7 @@
       "price": 51.73,
       "change": -0.13,
       "changePct": -0.25067,
-      "marketCap": 15958060444,
+      "marketCap": 15836702123,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -47615,7 +47615,7 @@
       "price": 42.43,
       "change": 0.95,
       "changePct": 2.29026,
-      "marketCap": 3184123921,
+      "marketCap": 3184124133,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -48239,7 +48239,7 @@
       "price": 16.54,
       "change": 0.35,
       "changePct": 2.16183,
-      "marketCap": 10386578596,
+      "marketCap": 9942310905,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -48499,7 +48499,7 @@
       "price": 23.73,
       "change": -0.7,
       "changePct": -2.86533,
-      "marketCap": 30154582342,
+      "marketCap": 30029943673,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -49045,7 +49045,7 @@
       "price": 409.04,
       "change": 9.28,
       "changePct": 2.32139,
-      "marketCap": 71627106477,
+      "marketCap": 71604584326,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -49305,7 +49305,7 @@
       "price": 36.29,
       "change": 0.26,
       "changePct": 0.72162,
-      "marketCap": 19604775484,
+      "marketCap": 19604774903,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -49669,7 +49669,7 @@
       "price": 41.79,
       "change": -0.44,
       "changePct": -1.04191,
-      "marketCap": 74524308344,
+      "marketCap": 73243410702,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -49799,7 +49799,7 @@
       "price": 35.33,
       "change": 0.53,
       "changePct": 1.52299,
-      "marketCap": 7693502878,
+      "marketCap": 7693503479,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -50215,7 +50215,7 @@
       "price": 79.06,
       "change": 0.75,
       "changePct": 0.95773,
-      "marketCap": 128590899624,
+      "marketCap": 128590905316,
       "scores": {
         "good": 3,
         "ok": 5,
@@ -50475,7 +50475,7 @@
       "price": 1.69,
       "change": 0.04,
       "changePct": 2.42424,
-      "marketCap": 2065610181,
+      "marketCap": 2065610367,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -51645,7 +51645,7 @@
       "price": 19.83,
       "change": -0.12,
       "changePct": -0.6015,
-      "marketCap": 5883598062,
+      "marketCap": 5883597804,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -51957,7 +51957,7 @@
       "price": 11.05,
       "change": -0.12,
       "changePct": -1.07431,
-      "marketCap": 166778533249,
+      "marketCap": 163379246158,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -53023,7 +53023,7 @@
       "price": 92.55,
       "change": -5.32,
       "changePct": -5.43578,
-      "marketCap": 265136606125,
+      "marketCap": 274346960283,
       "scores": {
         "good": 8,
         "ok": 0,
@@ -53049,7 +53049,7 @@
       "price": 63.64,
       "change": -2.66,
       "changePct": -4.01207,
-      "marketCap": 30282951828,
+      "marketCap": 30933808672,
       "scores": {
         "good": 1,
         "ok": 3,
@@ -53153,7 +53153,7 @@
       "price": 161.28,
       "change": 15.08,
       "changePct": 10.31464,
-      "marketCap": 207490267676,
+      "marketCap": 207490269128,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -53647,7 +53647,7 @@
       "price": 30.54,
       "change": 0.23,
       "changePct": 0.75883,
-      "marketCap": 11724001822,
+      "marketCap": 11724002280,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -54401,7 +54401,7 @@
       "price": 5.41,
       "change": 0.17,
       "changePct": 3.24427,
-      "marketCap": 9340780255,
+      "marketCap": 9340780542,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -54531,7 +54531,7 @@
       "price": 31.77,
       "change": 1.28,
       "changePct": 4.1981,
-      "marketCap": 13538982188,
+      "marketCap": 13205232270,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -54713,7 +54713,7 @@
       "price": 52.83,
       "change": 0.61,
       "changePct": 1.16813,
-      "marketCap": 126856071115,
+      "marketCap": 126856069107,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -55103,7 +55103,7 @@
       "price": 25.39,
       "change": 0.05,
       "changePct": 0.19732,
-      "marketCap": 154779912884,
+      "marketCap": 150897934428,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -55207,7 +55207,7 @@
       "price": 151.81,
       "change": 6.76,
       "changePct": 4.66046,
-      "marketCap": 5452044679,
+      "marketCap": 5452044830,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -55545,7 +55545,7 @@
       "price": 13.1,
       "change": 0.31,
       "changePct": 2.42377,
-      "marketCap": 3876966641,
+      "marketCap": 3876966654,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -55753,7 +55753,7 @@
       "price": 10.59,
       "change": -1.2,
       "changePct": -10.17812,
-      "marketCap": 6788589021,
+      "marketCap": 6788589052,
       "scores": {
         "good": 6,
         "ok": 1,
@@ -56065,7 +56065,7 @@
       "price": 41.29,
       "change": 1.67,
       "changePct": 4.21504,
-      "marketCap": 36835861647,
+      "marketCap": 36835864538,
       "scores": {
         "good": 3,
         "ok": 2,
@@ -56325,7 +56325,7 @@
       "price": 14.5,
       "change": 0.33,
       "changePct": 2.32886,
-      "marketCap": 3960365802,
+      "marketCap": 3960365817,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -56585,7 +56585,7 @@
       "price": 8.78,
       "change": 0.12,
       "changePct": 1.38568,
-      "marketCap": 10813124079,
+      "marketCap": 10878889985,
       "scores": {
         "good": 4,
         "ok": 1,
@@ -56845,7 +56845,7 @@
       "price": 83.03,
       "change": -2.59,
       "changePct": -3.02499,
-      "marketCap": 6017821272,
+      "marketCap": 6017821604,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -57417,7 +57417,7 @@
       "price": 66.68,
       "change": 0.8,
       "changePct": 1.21433,
-      "marketCap": 8039125637,
+      "marketCap": 8039125970,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -57937,7 +57937,7 @@
       "price": 10.58,
       "change": 0.28,
       "changePct": 2.71845,
-      "marketCap": 4924854322,
+      "marketCap": 4760275968,
       "scores": {
         "good": 7,
         "ok": 0,
@@ -58327,7 +58327,7 @@
       "price": 21.32,
       "change": 0.02,
       "changePct": 0.09389671,
-      "marketCap": 3209773011,
+      "marketCap": 3209773053,
       "scores": {
         "good": 5,
         "ok": 0,
@@ -58613,7 +58613,7 @@
       "price": 18.56,
       "change": -0.06,
       "changePct": -0.32223,
-      "marketCap": 9049349423,
+      "marketCap": 8881288995,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -58821,7 +58821,7 @@
       "price": 209.44,
       "change": 2.85,
       "changePct": 1.37954,
-      "marketCap": 250970762381,
+      "marketCap": 247004457195,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -58873,7 +58873,7 @@
       "price": 10.59,
       "change": 0.27,
       "changePct": 2.61628,
-      "marketCap": 15522999711,
+      "marketCap": 15168848253,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -59081,7 +59081,7 @@
       "price": 88.72,
       "change": -3.22,
       "changePct": -3.50228,
-      "marketCap": 3078028169,
+      "marketCap": 3078028258,
       "scores": {
         "good": 7,
         "ok": 1,
@@ -59419,7 +59419,7 @@
       "price": 35.68,
       "change": 0.27,
       "changePct": 0.7625,
-      "marketCap": 2756605295,
+      "marketCap": 2786174345,
       "scores": {
         "good": 2,
         "ok": 3,
@@ -59549,7 +59549,7 @@
       "price": 35.5,
       "change": -2.27,
       "changePct": -6.01006,
-      "marketCap": 3630467211,
+      "marketCap": 3630467105,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -60017,7 +60017,7 @@
       "price": 14.87,
       "change": 0.33,
       "changePct": 2.2696,
-      "marketCap": 7031841764,
+      "marketCap": 7031841779,
       "scores": {
         "good": 5,
         "ok": 3,
@@ -60043,7 +60043,7 @@
       "price": 81.84,
       "change": -3.98,
       "changePct": -4.63761,
-      "marketCap": 182682243578,
+      "marketCap": 182682237276,
       "scores": {
         "good": 6,
         "ok": 2,
@@ -60979,7 +60979,7 @@
       "price": 54.33,
       "change": 0.26,
       "changePct": 0.48086,
-      "marketCap": 9460645184,
+      "marketCap": 9403679255,
       "scores": {
         "good": 1,
         "ok": 3,
@@ -61057,7 +61057,7 @@
       "price": 65.58,
       "change": 0.38,
       "changePct": 0.58282,
-      "marketCap": 143561970272,
+      "marketCap": 141280961400,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -61109,7 +61109,7 @@
       "price": 81.45,
       "change": 2.26,
       "changePct": 2.8539,
-      "marketCap": 16444995685,
+      "marketCap": 16444995033,
       "scores": {
         "good": 4,
         "ok": 2,
@@ -61889,7 +61889,7 @@
       "price": 119.93,
       "change": 0,
       "changePct": 0,
-      "marketCap": 7412145325,
+      "marketCap": 7412145085,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -61993,7 +61993,7 @@
       "price": 75.77,
       "change": 1.05,
       "changePct": 1.40525,
-      "marketCap": 5390216957,
+      "marketCap": 5217612745,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -62045,7 +62045,7 @@
       "price": 17.52,
       "change": -0.09,
       "changePct": -0.51107,
-      "marketCap": 2842931628,
+      "marketCap": 2842931453,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -62331,7 +62331,7 @@
       "price": 127.33,
       "change": 4.39,
       "changePct": 3.57085,
-      "marketCap": 5876100983,
+      "marketCap": 5876101111,
       "scores": {
         "good": 4,
         "ok": 3,
@@ -62357,7 +62357,7 @@
       "price": 101.3,
       "change": 1.26,
       "changePct": 1.2595,
-      "marketCap": 44817361465,
+      "marketCap": 44817361668,
       "scores": {
         "good": 2,
         "ok": 1,
@@ -62383,7 +62383,7 @@
       "price": 12.61,
       "change": 0.64,
       "changePct": 5.3467,
-      "marketCap": 6096239647,
+      "marketCap": 5851039735,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -62825,7 +62825,7 @@
       "price": 14.79,
       "change": 0.54,
       "changePct": 3.78947,
-      "marketCap": 34498312035,
+      "marketCap": 34269465300,
       "scores": {
         "good": 3,
         "ok": 3,
@@ -63215,7 +63215,7 @@
       "price": 37.045,
       "change": -0.675,
       "changePct": -1.7895,
-      "marketCap": 5063780812,
+      "marketCap": 5063780331,
       "scores": {
         "good": 6,
         "ok": 1,
@@ -63371,7 +63371,7 @@
       "price": 34.46,
       "change": 0.29,
       "changePct": 0.8487,
-      "marketCap": 3198581439,
+      "marketCap": 3198581473,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -63631,7 +63631,7 @@
       "price": 91.71,
       "change": 0.78,
       "changePct": 0.8578,
-      "marketCap": 12549590531,
+      "marketCap": 12549589980,
       "scores": {
         "good": 2,
         "ok": 2,
@@ -63943,7 +63943,7 @@
       "price": 163.99,
       "change": -2.36,
       "changePct": -1.4187,
-      "marketCap": 39029620984,
+      "marketCap": 39029620656,
       "scores": {
         "good": 2,
         "ok": 6,
@@ -64385,7 +64385,7 @@
       "price": 2.19,
       "change": 0.02,
       "changePct": 0.92166,
-      "marketCap": 22018437701,
+      "marketCap": 21668636670,
       "scores": {
         "good": 6,
         "ok": 1,
@@ -64619,7 +64619,7 @@
       "price": 33.71,
       "change": 0.29,
       "changePct": 0.86774,
-      "marketCap": 17732015608,
+      "marketCap": 17732015676,
       "scores": {
         "good": 2,
         "ok": 4,
@@ -64801,7 +64801,7 @@
       "price": 26.07,
       "change": -0.34,
       "changePct": -1.28739,
-      "marketCap": 5623466760,
+      "marketCap": 5729644265,
       "scores": {
         "good": 3,
         "ok": 1,
@@ -65087,7 +65087,7 @@
       "price": 310.16,
       "change": 4.21,
       "changePct": 1.37604,
-      "marketCap": 12825143914,
+      "marketCap": 12825143294,
       "scores": {
         "good": 5,
         "ok": 2,
@@ -65893,7 +65893,7 @@
       "price": 9.56,
       "change": 0.34,
       "changePct": 3.68764,
-      "marketCap": 9998749269,
+      "marketCap": 9998748667,
       "scores": {
         "good": 6,
         "ok": 0,
@@ -66075,7 +66075,7 @@
       "price": 29.47,
       "change": 1.02,
       "changePct": 3.58524,
-      "marketCap": 6646094027,
+      "marketCap": 6646093821,
       "scores": {
         "good": 5,
         "ok": 1,
@@ -66465,7 +66465,7 @@
       "price": 87.23,
       "change": -1.08,
       "changePct": -1.22296,
-      "marketCap": 25260707070,
+      "marketCap": 25260706808,
       "scores": {
         "good": 6,
         "ok": 1,
